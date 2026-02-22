@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SpeakUp</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h1>Discussify💭</h1>
+    <div>
+        <button onclick="showHome()">Home</button>
+        <button onclick="showDiscussion()">Start</button>
+        <button onclick="showLog()">Log</button>
+    </div>
+</nav>
+
+<!-- HOME -->
+<section id="homePage" class="page active">
+    <div class="card">
+        <h2>Welcome 👋</h2>
+        <p>Brainstorming time!</p>
+
+        <select id="difficulty">
+            <option value="easy">Easy</option>
+            <option value="medium">Medium</option>
+            <option value="hard">Hard</option>
+        </select>
+
+        <select id="timeSelect">
+            <option value="180">3 minutes</option>
+            <option value="300" selected>5 minutes</option>
+        </select>
+
+        <button onclick="startDiscussion()">Start Discussion</button>
+    </div>
+</section>
+
+<!-- DISCUSSION -->
+<section id="discussionPage" class="page">
+    <div class="card">
+        <h2 id="prompt">Click Start to reveal prompt</h2>
+
+        <div id="timer">05:00</div>
+
+        <textarea id="notes" placeholder="Type what your group discussed..."></textarea>
+
+        <div id="controls">
+            <button onclick="startTimerNow()">Start Timer</button>
+            <button onclick="saveAndNext()">Save & Next</button>
+        </div>
+    </div>
+</section>
+<!-- LOG -->
+<section id="logPage" class="page">
+    <div class="card">
+        <h2>Discussion Log</h2>
+        <div id="logContainer"></div>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
